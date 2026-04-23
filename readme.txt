@@ -1,4 +1,4 @@
-Phishing URL Detection System (Desktop Application)
+Phishing URL Detection Using Machine Learning (Desktop Application)
 
 This project is a machine learning-based desktop application designed to detect whether a given URL is phishing or legitimate. It combines AI-based prediction with real-world threat intelligence to provide accurate and explainable results through a modern graphical user interface.
 
